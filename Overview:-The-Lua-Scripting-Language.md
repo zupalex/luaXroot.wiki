@@ -234,7 +234,7 @@ The AND, OR, NOT operator are though very different
 | C operator 	| Lua operator 	|
 |:----------:	|:------------:	|
 |     &&     	|      and     	|
-|     ||     	|      or      	|
+|     \|\|     	|      or      	|
 |      !     	|      not     	|
 
 **Please note that the C "!=" equivalent in Lua is not "not=" or "not =" or "not ==". It is written as stated above "~="**
@@ -249,7 +249,7 @@ Bitwise operators are also available
 | Operator 	|  Functionality 	|
 |:--------:	|:--------------:	|
 |     &    	|   bitmask AND  	|
-|     |    	|   bitmask OR   	|
+|     \|    	|   bitmask OR   	|
 |    <<    	|  bitshift left 	|
 |    >>    	| bitshift right 	|
 
