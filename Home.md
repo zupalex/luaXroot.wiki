@@ -4,8 +4,8 @@ If you ended up here by accident, I don't know what you could have possibly type
 ...  
 ...  
 
-If you're still here I guess you want either an index of this documentation or the installation instruction.
-For the installation, the [README.md is here for that](https://github.com/zupalex/luaXroot#luaxroot)
+If you're still here I guess you want either an index of this documentation or the installation instruction.  
+For the installation, the [README.md is here for that](https://github.com/zupalex/luaXroot#luaxroot).  
 For the documentation, there you go:
 
 # [Overview](https://github.com/zupalex/luaXroot/wiki/Overview)
