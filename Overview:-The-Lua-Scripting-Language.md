@@ -53,6 +53,8 @@ More about the userdata later.
 ## thread
 We don't really care here.
 
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#introduction)
+
 # The Environment
 
 Variables are scoped in Lua as they are in other languages. For instance a C snippet that would be
@@ -188,6 +190,8 @@ When a variable is declared globally like explained earlier, what is happening i
 ```
 The way to process through a table is slightly different according to the way it has been filled (as an array or as an key-value struct like object). These ways are discussed in the next sub-section.
 
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#introduction)
+
 # operators, if, else, for and while statements
 Statements are quite similar to C statements, just with slightly different syntax.
 
@@ -223,6 +227,8 @@ And a modulo operator % (integer rest of the euclidean division)
 ```
    14%3 = 2
 ```
+
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#introduction)
 
 ## if statement
 the if statement is written in the following way.
@@ -270,6 +276,8 @@ Lua if-elseif-else statement
 
 Please note that the *elseif* statement takes no space between *else* and *if*. Also the *elseif* statement **needs** a *then* after the condition while the *else* **does not**.
 
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#introduction)
+
 ## for statement
 The for statement is very similar as well
 C for statement
@@ -300,3 +308,5 @@ The step could also be negative
       [some fancy stuffs]
    end
 ```
+
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#introduction)
