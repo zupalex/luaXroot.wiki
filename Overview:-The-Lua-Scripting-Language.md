@@ -230,6 +230,7 @@ The following list give the correspondence between the C operator (on the left) 
 |     >=     	|      >=      	|  more than or equal to  	|
 
 The AND, OR, NOT operator are though very different
+
 | C operator 	| Lua operator 	|
 |:----------:	|:------------:	|
 |     &&     	|      and     	|
@@ -244,6 +245,7 @@ Lua also offer a convenient power operator ^
 ```
 
 Bitwise operators are also available
+
 | Operator 	|  Functionality 	|
 |:--------:	|:--------------:	|
 |     &    	|   bitmask AND  	|
