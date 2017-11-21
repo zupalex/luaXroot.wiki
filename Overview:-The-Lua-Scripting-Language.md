@@ -215,23 +215,26 @@ Statements are quite similar to C statements, just with slightly different synta
 The operators are very similar to the C operators.  
 The following list give the correspondence between the C operator (on the left) and the Lua operator (on the right)  
 
-| +  	| + (addition)                 	|
-|----	|------------------------------	|
-| -  	| - (substraction)             	|
-| /  	| / (division)                 	|
-| *  	| * (multiplication)           	|
-| =  	| = (equal **ASSIGNMENT**)     	|
-| == 	| == (equal to **COMPARISON**) 	|
-| != 	| ~= (not equal)               	|
-| <  	| < (less than)                	|
-| <= 	| <= (less than or equal to)   	|
-| >  	| > (more than)                	|
-| >= 	| >= (more than or equal to)   	|
+| C operator 	| Lua operator 	|         Comments        	|
+|:----------:	|:------------:	|:-----------------------:	|
+|      +     	|       +      	|         addition        	|
+|      -     	|       -      	|       substraction      	|
+|      /     	|       /      	|         division        	|
+|      *     	|       *      	|      multiplication     	|
+|      =     	|       =      	|   equal **ASSIGNMENT**  	|
+|     ==     	|      ==      	| equal to **COMPARISON** 	|
+|     !=     	|      ~=      	|        not equal        	|
+|      <     	|       <      	|        less than        	|
+|     <=     	|      <=      	|  less than or equal to  	|
+|      >     	|       >      	|        more than        	|
+|     >=     	|      >=      	|  more than or equal to  	|
 
 The AND, OR, NOT operator are though very different
-- &&  <->  and
-- ||  <->  or
-- !   <->  not
+| C operator 	| Lua operator 	|
+|:----------:	|:------------:	|
+|     &&     	|      and     	|
+|     ||     	|      or      	|
+|      !     	|      not     	|
 
 **Please note that the C "!=" equivalent in Lua is not "not=" or "not =" or "not ==". It is written as stated above "~="**
 
@@ -241,11 +244,12 @@ Lua also offer a convenient power operator ^
 ```
 
 Bitwise operators are also available
-
-- &    bitmask AND  
-- |    bitmask OR  
-- <<   bitshift left  
-- \>\>   bitshift right  
+| Operator 	|  Functionality 	|
+|:--------:	|:--------------:	|
+|     &    	|   bitmask AND  	|
+|     |    	|   bitmask OR   	|
+|    <<    	|  bitshift left 	|
+|    >>    	| bitshift right 	|
 
 And a modulo operator % (integer rest of the euclidean division)
 ```
