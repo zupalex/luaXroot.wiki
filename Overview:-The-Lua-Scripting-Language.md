@@ -215,10 +215,10 @@ Statements are quite similar to C statements, just with slightly different synta
 The operators are very similar to the C operators.  
 The following list give the correspondence between the C operator (on the left) and the Lua operator (on the right)  
 
-- +   <->   + (addition)
-- -   <->   - (substraction)
+- \+   <->   + (addition)
+- \-   <->   - (substraction)
 - /   <->   / (division)
-- *   <->   * (multiplication)
+- \*   <->   * (multiplication)
 - =   <->   = (equal **ASSIGNMENT**)
 - ==  <->  == (equal to **COMPARISON**)
 - !=  <->  ~= (not equal)
