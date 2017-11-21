@@ -1,6 +1,6 @@
 # [Overview](https://github.com/zupalex/luaXroot/wiki/Overview)
 - [The Lua scripting language](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language)
-- [Functionalities](https://github.com/zupalex/luaXroot/wiki/Overview:-Generalities)
+- [Functionalities](https://github.com/zupalex/luaXroot/wiki/Overview:-Functionalitites)
 
 # Built-in functions
 - [General functions](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
