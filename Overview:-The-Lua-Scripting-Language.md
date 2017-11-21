@@ -410,7 +410,7 @@ Lua offer another way to do that though
 ```
 would print exactly the same thing.  
 The *ipairs* relates to the fact that tables are associative containers with each entry being a key and a value. When tables are used as arrays, the keys are merely the element number (in the order they have been inserted in the table).  
-We are here considering the pairs of key-values in the table *tbl*, and assign the *key* to *i* ans the *value* to *v*.
+We are here considering the pairs of key-value in the table *tbl*, and assign the *key* to *i* and the *value* to *v*.
 
 Something similar can be done for tables not used as arrays. For instance
 ```
@@ -433,5 +433,6 @@ would print
    energy     666.666
 ```
 Note that I put a random order for the print out. This is because when the *keys* for a table are not integer of increasing order starting from 1 separated by steps of 1, the order in which they are processed is random.
+Note also that this time we are calling *pairs* and not *ipairs*. The keys are not integers anymore.
 
 [go back to top](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#introduction)
