@@ -59,7 +59,7 @@ They are the same than their C counterpart types.
 ## table
 *table* are associative arrays.  
 They can behave like a standard C array or as maps with an association of a *key* and a *value*.  
-More about table a bit later.
+More about table [here](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#tables) and [here]()
 
 ## userdata
 *userdata* are used as a link to C pointers. They are particularly useful for example to associate a C++ class to an object that can be manipulated in Lua.  
