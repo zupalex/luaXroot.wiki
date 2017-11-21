@@ -1,4 +1,4 @@
-# Overview
+# [Overview](https://github.com/zupalex/luaXroot/wiki/Overview)
 - Functionalities
 - The Lua scripting language
 
