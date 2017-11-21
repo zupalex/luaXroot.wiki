@@ -140,7 +140,6 @@ end                                         // message2 falls out of scope here
 The tables are one of the main tool for any Lua script. They can be used as C arrays or vectors, or as some kind of dynamic structures.
 
 Let's consider the following C statements
-
 ```
    int array[3];
 
@@ -150,15 +149,31 @@ Let's consider the following C statements
 ```
 
 would be
-
 ```
    local array = {}      -- this "declares" the table
    array[1] = 3
    array[2] = 1
    array[3] = 4
 ```
+or
+```
+   local array = { 3, 1, 4 }      -- this "declares" and populates the table
+```
 
 Please note that in Lua, arrays starts at index 1 and not 0.
+
+Another way to achieve the say thing and that would give a behavior closer to a C vector would be
+```
+   local array = {}        -- this "declares" the table
+   table.insert(array, 3)  -- append 3 at the end of the array, here element number 1
+   table.insert(array, 1)  -- append 1 at the end of the array, here element number 2
+   table.insert(array, 4)  -- append 4 at the end of the array, here element number 4
+```
+The function *table.insert* is behaving similarly to the *push_back* function with C vectors.
+When tables are populated as arrays or vector, the size can be retrieved using the # operator
+```
+   print(#array)    -- would print 3 because we inserted 3 elements in our table
+```
 
 Now a table could be used as a struct.
 
@@ -179,6 +194,7 @@ Would be
       strip = 0
    }
 ```
+**Please note that in this case the operator # would not return the size of the table. There is not easy way to get how many elements are in a table using key-value association.**
 
 When the table is initialized with elements, these elements are separated with a coma (,).
 As we already said, tables are dynamic, so nothing prevents you to then add members to that structure (something that would not be possible in C.
@@ -362,5 +378,59 @@ Lua while loop
       end
    end
 ```
+
+# Reading tables
+The content of a table can be read in different ways.  
+If the table is a simple array/vector, one could do it the C way
+```
+   local tbl = { 3, 1, 4, 1, 5, 7 }
+
+   for i = 1 , #tbl do
+      print(tbl[i])
+   end
+```
+would print on the screen
+```
+3
+1
+4
+1
+5
+7
+```
+
+Lua offer another way to do that though
+```
+  local tbl = { 3, 1, 4, 1, 5, 7 }
+
+   for i, v in ipairs(tbl) do
+      print(v)
+   end
+```
+would print exactly the same thing.  
+The *ipairs* relates to the fact that tables are associative containers with each entry being a key and a value. When tables are used as arrays, the keys are merely the element number (in the order they have been inserted in the table).  
+We are here considering the pairs of key-values in the table *tbl*, and assign the *key* to *i* ans the *value* to *v*.
+
+Something similar can be done for tables not used as arrays. For instance
+```
+   local detector = {
+      entry = 987654,
+      energy = 666.666,
+      strip = 3,
+      timestamp = 14157
+   }
+
+   for k, v in pairs(detector) do
+      print(k, v)
+   end
+```
+would print
+```
+   entry      987654
+   strip      3
+   timestamp  14157
+   energy     666.666
+```
+Note that I put a random order for the print out. This is because when the *keys* for a table are not integer of increasing order starting from 1 separated by steps of 1, the order in which they are processed is random.
 
 [go back to top](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#introduction)
