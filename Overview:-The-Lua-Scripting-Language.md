@@ -20,6 +20,7 @@ The following sub-sections are explaining the basic concepts of the Lua scriptin
   - [elseif, else statements](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#elseif-else-statments)
   - [for loop](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#for-statement)
   - [while loop](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#while-loop)
+- [Reading tables](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#reading-tables)
 
 # Variables and types
 
@@ -59,7 +60,7 @@ They are the same than their C counterpart types.
 ## table
 *table* are associative arrays.  
 They can behave like a standard C array or as maps with an association of a *key* and a *value*.  
-More about table [here](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#tables) and [here]()
+More about table [here](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#tables) and [here](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#reading-tables)
 
 ## userdata
 *userdata* are used as a link to C pointers. They are particularly useful for example to associate a C++ class to an object that can be manipulated in Lua.  
