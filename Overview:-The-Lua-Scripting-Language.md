@@ -14,12 +14,12 @@ The following sub-sections are explaining the basic concepts of the Lua scriptin
   - [userdata](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#userdata)
 - [The Environment](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#the-environment)
 - [Tables](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#tables)
-- [Operators and Statements]()
-  - [The operators]
-  - [if statement]
-  - [elseif, else statements]
-  - [for loop]
-  - [while loop]
+- [Operators and Statements](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#operators-and-statements)
+  - [The operators](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#the-operators)
+  - [if statement](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#if-statement)
+  - [elseif, else statements](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#elseif-else-statments)
+  - [for loop](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#for-statement)
+  - [while loop](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#while-loop)
 
 # Variables and types
 
