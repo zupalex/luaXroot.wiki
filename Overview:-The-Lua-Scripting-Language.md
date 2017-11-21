@@ -6,6 +6,21 @@ It is also *dynamic* which means that you can modify it while the program is run
 
 The following sub-sections are explaining the basic concepts of the Lua scripting language. Anyone slightly experienced with other programming language should get confortable with it easily.
 
+### Index:
+- [Variables and types](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#variables-and-types)
+  - [nil](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#nil)
+  - [boolean, number and string](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#boolean-number-ans-string)
+  - [table](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#table)
+  - [userdata](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#userdata)
+- [The Environment](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#the-environment)
+- [Tables](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#tables)
+- [Operators and Statements]()
+  - [The operators]
+  - [if statement]
+  - [elseif, else statements]
+  - [for loop]
+  - [while loop]
+
 # Variables and types
 
 Unlike a language like C, Lua variables do not *need* to be declared nor typed. For instance in C you would need to write the following to assign 3 variables to respectively integer, string of character and floating point number
@@ -193,7 +208,7 @@ The way to process through a table is slightly different according to the way it
 
 [go back to top](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#introduction)
 
-# operators, if, else, for and while statements
+# Operators and Statements
 Statements are quite similar to C statements, just with slightly different syntax.
 
 ## The operators
