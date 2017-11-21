@@ -6,3 +6,7 @@ It is also easy to add custom classes using the provided tools, and use them fro
 The following sub-sections will focus on the different functionalities and give the relevant basic information about the Lua language. Most of it is taken directly from the [Lua documentation](https://www.lua.org/manual/5.3/manual.html).
 
 If you simply wish to read how to start an existing script and display histograms [this section](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions) is what you are looking for.
+
+## Index of the Overview section:
+- [The Lua scripting language](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language)
+- [Functionalities](https://github.com/zupalex/luaXroot/wiki/Overview:-Generalities)
