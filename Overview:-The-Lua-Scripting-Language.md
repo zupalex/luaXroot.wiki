@@ -1,1 +1,302 @@
-placeholder for brief Lua description
+# Introduction
+The best introduction to Lua is of course [the one written by the authors themselves](https://www.lua.org/manual/5.3/manual.html).
+
+In a Nutshell, Lua is a *scripting language* which means that it is not a language by itself. It works as an additional layer to another program. This allows to be able to modify the properties and functionalities of the program without having to recompile the source code.  
+It is also *dynamic* which means that you can modify it while the program is running. Everything happens in modules which can be added or removed extremely easily, encouraging experimentation.
+
+The following sub-sections are explaining the basic concepts of the Lua scripting language. Anyone slightly experienced with other programming language should get confortable with it easily.
+
+# Variables and types
+
+Unlike a language like C, Lua variables do not *need* to be declared nor typed. For instance in C you would need to write the following to assign 3 variables to respectively integer, string of character and floating point number
+
+```
+int i = 5;
+string s = "This is a string";
+float f = 3.14157;
+```
+
+In Lua you would write directly
+
+```
+i = 5
+s = "This is a string"
+f = 3.14157
+``` 
+
+The types are deduced from the assigned value. They are also not definitive. You could reassigned the variable i later on to something else with a different type. Note that you also do not need anything at the end of a line to terminate it. You can though use a semi-colon to separate different statements on the same line
+
+```
+i = 5; s = "This is a string"; f = 3.14157
+```
+
+There are 8 basic types in Lua: *nil*, *boolean*, *number*, *string*, *function*, *userdata*, *thread*, and *table*
+## nil
+Have only one value which is... **nil**  
+It means the absence of any useful value. It is used to reset a variable, to kind of "delete" it from the environment.
+
+## boolean, number ans string
+They are the same than their C counterpart types.  
+*boolean* are either **true** or **false**
+*number* are either integer or floating point, without distinction  
+*string* are chain of characters of variable length terminated by '**\0**' or the **NULL** character
+
+## table
+*table* are associative arrays.  
+They can behave like a standard C array or as maps with an association of a *key* and a *value*.  
+More about table a bit later.
+
+## userdata
+*userdata* are used as a link to C pointers. They are particularly useful for example to associate a C++ class to an object that can be manipulated in Lua.  
+More about the userdata later.
+
+## thread
+We don't really care here.
+
+# The Environment
+
+Variables are scoped in Lua as they are in other languages. For instance a C snippet that would be
+
+```
+[assuming a boolean x has been set earlier in the code]
+
+int a;                                      // a is declared here
+
+if(x == true)
+{
+   a = 1;                                   // a is in scope because declared outside and before the if
+   string message1 = "a is equal to 1";     // message1 is declared here
+   cout << message1 << endl;
+}                                           // end of message1 scope
+else
+{
+   a = 2;                                   // a is in scope because declared outside and before the if
+   string message2 = "a is equal to 2";     // message2 is declared here
+   cout << message2 << endl; 
+}                                           // end of message2 scope
+
+                                            // a is still in scope but message1 and message2 are not
+```
+
+Writing something similar in Lua using the variable definition described above would not give quite the same result
+
+```
+[assuming a boolean x has been set earlier in the code]
+
+a = 0                                       // a is **globally** declared here
+
+if x then
+   a = 1                                    // a is in scope because declared **globally** before
+   message1 = "a is equal to 1"             // message1 is **globally** declared here
+   print(message1)                          
+else
+   a = 2                                    // a AND message1 are in scope because declared **globally** before
+   message2 = "a is equal to 2"             // message2 is **globally** declared here
+   print(message2) 
+end                                          
+
+                                            // a, message1 and message2 are still in scope because **globally** declared
+```
+
+By default, Lua variables will be global meaning that once defined, they are here to stay. If you want to scope them, you have to use the keyword *local*
+
+```
+[assuming a boolean x has been set earlier in the code]
+
+local a = 0                                 // a is locally declared here
+
+if x then
+   a = 1                                    // a is in scope because declared outside and before the if statement
+   local message1 = "a is equal to 1"       // message1 is locally declared within the if statement
+   print(message1)                          
+else                                        // message1 falls out of scope here
+   a = 2                                    // a is in scope because declared outside and before the if statement
+   local message2 = "a is equal to 2"       // message2 is locally declared within the if statement
+   print(message2)
+end                                         // message2 falls out of scope here                           
+
+                                            // a is still in scope because locally declared outside of the if statement
+```
+
+# Tables
+The tables are one of the main tool for any Lua script. They can be used as C arrays or vectors, or as some kind of dynamic structures.
+
+Let's consider the following C statements
+
+```
+   int array[3];
+
+   array[0] = 3;
+   array[1] = 1;
+   array[2] = 4;
+```
+
+would be
+
+```
+   local array = {}      -- this "declares" the table
+   array[1] = 3
+   array[2] = 1
+   array[3] = 4
+```
+
+Please note that in Lua, arrays starts at index 1 and not 0.
+
+Now a table could be used as a struct.
+
+```
+   struct detector{
+      unsigned long long entry = 0;
+      double energy = 0;
+      int strip = 0;
+   };
+```
+
+Would be
+
+```
+   local detector = {
+      entry = 0,
+      energy = 0,
+      strip = 0
+   }
+```
+
+When the table is initialized with elements, these elements are separated with a coma (,).
+As we already said, tables are dynamic, so nothing prevents you to then add members to that structure (something that would not be possible in C.
+
+```
+   detector.timestamp = 0
+```
+
+And now your detector structure has a new member called timestamp.
+
+Note that the dot (.) is used as an accessor to table members, similarly to how one would access a struc member in C. But this is just a helper syntax for the actual accessor []
+
+```
+   detector["timestamp"] = 0    -- this would produce the same result as above
+```
+
+Actually tables are really the *base* of Lua since everything is registered in a global table called **_G**.  
+When a variable is declared globally like explained earlier, what is happening is that this variable is actually registered in that global table.
+
+```
+   var = 3.14157      -- a global number is declared here
+
+   print(var)         -- will print on the screen "3.14157"
+   print(_G["var"])   -- will print on the screen... "3.14157", congratulation
+```
+The way to process through a table is slightly different according to the way it has been filled (as an array or as an key-value struct like object). These ways are discussed in the next sub-section.
+
+# operators, if, else, for and while statements
+Statements are quite similar to C statements, just with slightly different syntax.
+
+## The operators
+The operators are very similar to the C operators.  
+The following list give the correspondence between the C operator (on the left) and the Lua operator (on the right)  
+
+- +   <->   + (addition)
+- -   <->   - (substraction)
+- /   <->   / (division)
+- *   <->   * (multiplication)
+- =   <->   = (equal **ASSIGNMENT**)
+- ==  <->  == (equal to **COMPARISON**)
+- !=  <->  ~= (not equal)
+- <   <->   < (less than)
+- <=  <->  <= (less than or equal to)
+- \>   <->   > (more than)
+- \>=  <->  >= (more than or equal to)
+
+Lua also offer a convenient power operator ^
+```
+   2^3 = 8
+```
+
+Bitwise operators are also available
+
+- &    bitmask AND  
+- |    bitmask OR  
+- <<   bitshift left  
+- \>\>   bitshift right  
+
+And a modulo operator % (integer rest of the euclidean division)
+```
+   14%3 = 2
+```
+
+## if statement
+the if statement is written in the following way.
+C if statement
+```
+   if(a == b)
+   {
+      [do something]
+   }
+```
+Lua if statement
+```
+   if a == b then
+      [do something]
+   end
+```
+
+## elseif, else statments
+the else statements are written the following way
+C if-else if-else statement
+```
+   if(a == b)
+   {
+      [do something]
+   }
+   else if(a < b)
+  {
+      [do something else]
+  }
+  else
+  {
+      [do something else]
+  }
+```
+Lua if-elseif-else statement
+```
+   if a == b then
+      [do something]
+   elseif a < b then
+      [do something else]
+   else
+      [do something else]
+   end
+```
+
+Please note that the *elseif* statement takes no space between *else* and *if*. Also the *elseif* statement **needs** a *then* after the condition while the *else* **does not**.
+
+## for statement
+The for statement is very similar as well
+C for statement
+```
+   for(int i =0; i <= 9; i++)
+   {
+      [do something]
+   }
+```
+Lua for statement
+```
+   for i=0,9 do
+      [do something]
+   end
+```
+
+The Lua for statement can take an extra parameter to specify the step
+```
+   for i=1,10,2 do
+      [do something]
+   end
+```
+will produce a loop that will use the following values of i: 1, 3, 5, 7, 9.  
+The next value would be 11 since the step is 2 but since we specified that we want i to be maximally 10, it stops at 9.  
+The step could also be negative
+```
+   for i = 100,-50,-15 do
+      [some fancy stuffs]
+   end
+```
