@@ -119,6 +119,7 @@ end                                         // message2 falls out of scope here
 
                                             // a is still in scope because locally declared outside of the if statement
 ```
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#introduction)
 
 # Tables
 The tables are one of the main tool for any Lua script. They can be used as C arrays or vectors, or as some kind of dynamic structures.
@@ -210,6 +211,13 @@ The following list give the correspondence between the C operator (on the left) 
 - <=  <->  <= (less than or equal to)
 - \>   <->   > (more than)
 - \>=  <->  >= (more than or equal to)
+
+The AND, OR, NOT operator are though very different
+- &&  <->  and
+- ||  <->  or
+- !   <->  not
+
+**Please note that the C "!=" equivalent in Lua is not "not=" or "not =" or "not ==". It is written as stated above "~="**
 
 Lua also offer a convenient power operator ^
 ```
@@ -306,6 +314,30 @@ The step could also be negative
 ```
    for i = 100,-50,-15 do
       [some fancy stuffs]
+   end
+```
+## while loop
+The while loop is again very similar
+C while
+```
+   bool b = false
+   int x, y = 14941, 9642 
+   while(!b)
+   {
+      if(x%y < 5) b = true;
+      else x = x-y;
+   }
+```
+Lua while loop
+```
+   local b = false
+   local x, y = 14941, 9642
+   while not b do
+      if x%y < 5 then
+         b = true
+      else
+         x = x-y
+      end
    end
 ```
 
