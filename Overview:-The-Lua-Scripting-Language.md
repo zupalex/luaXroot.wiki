@@ -58,9 +58,21 @@ It means the absence of any useful value. It is used to reset a variable, to kin
 
 ## boolean, number ans string
 They are the same than their C counterpart types.  
-*boolean* are either **true** or **false**
-*number* are either integer or floating point, without distinction  
-*string* are chain of characters of variable length terminated by '**\0**' or the **NULL** character
+*boolean* are either **true** or **false**.  
+*number* are either integer or floating point, without distinction.    
+*string* are chain of characters of variable length terminated by '**\0**' or the **NULL** character.  
+*string* can be concatenated together using the operator ".."
+```
+   print("Hello".." World".." !!")
+```
+would print on screen "Hello World !!".
+Please note that if you need to sequentially concatenate strings this might not be very efficient. For instance it is not recommended to do the following
+```
+   local s = "Hello"
+   s = s.." World"
+   s = s.." !!"
+```
+In this case you are copying the value of the string s several times while it is unnecessary. This won't be an issue with short strings but may become one if performances are important while dealing with long strings. If you need to sequentially append strings at the end of another string you should look into the [*table.concat*]() function discussed a bit later.
 
 ## table
 *table* are associative arrays.  
@@ -442,6 +454,13 @@ would print
 ```
 Note that I put a random order for the print out. This is because when the *keys* for a table are not integer of increasing order starting from 1 separated by steps of 1, the order in which they are processed is random.
 Note also that this time we are calling *pairs* and not *ipairs*. The keys are not integers anymore.
+
+### Concatenating strings from a table
+Tables offer another nice functionality: the concatenation of all the strings contained within a table. For this to work, the table needs to be used a sorted array
+```
+   local str = { "Hello", " ", "World", " !!"}
+   print(table.concat(str))    -- will print "Hello World !!"
+```
 
 [go back to top](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#introduction)
 
