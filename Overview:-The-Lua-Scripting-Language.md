@@ -72,7 +72,7 @@ Please note that if you need to sequentially concatenate strings this might not 
    s = s.." World"
    s = s.." !!"
 ```
-In this case you are copying the value of the string s several times while it is unnecessary. This won't be an issue with short strings but may become one if performances are important while dealing with long strings. If you need to sequentially append strings at the end of another string you should look into the [*table.concat*]() function discussed a bit later.
+In this case you are copying the value of the string s several times while it is unnecessary. This won't be an issue with short strings but may become one if performances are important while dealing with long strings. If you need to sequentially append strings at the end of another string you should look into the [*table.concat*](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#concatenating-strings-from-a-table) function discussed a bit later.
 
 ## table
 *table* are associative arrays.  
