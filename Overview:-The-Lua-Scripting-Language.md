@@ -62,6 +62,9 @@ They are the same than their C counterpart types.
 They can behave like a standard C array or as maps with an association of a *key* and a *value*.  
 More about table [here](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#tables) and [here](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#reading-tables)
 
+## function
+Self explanatory. Functions are described into more details [here]().
+
 ## userdata
 *userdata* are used as a link to C pointers. They are particularly useful for example to associate a C++ class to an object that can be manipulated in Lua.  
 More about the userdata later.
@@ -434,5 +437,10 @@ would print
 ```
 Note that I put a random order for the print out. This is because when the *keys* for a table are not integer of increasing order starting from 1 separated by steps of 1, the order in which they are processed is random.
 Note also that this time we are calling *pairs* and not *ipairs*. The keys are not integers anymore.
+
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#introduction)
+
+# Functions
+
 
 [go back to top](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#introduction)
