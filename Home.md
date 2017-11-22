@@ -6,7 +6,7 @@ If you ended up here by accident, I don't know what you could have possibly type
 
 If you're still here I guess you either want an index of this documentation or the installation instructions.  
 For the installation, the [README.md is here for that](https://github.com/zupalex/luaXroot#luaxroot).  
-For the documentation, there you go:
+The main lines of the documentation can be found below. For a more detailed index [follow this link]().
 
 # [Overview](https://github.com/zupalex/luaXroot/wiki/Overview)
 - [The Lua scripting language](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language)
