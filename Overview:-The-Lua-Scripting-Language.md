@@ -512,7 +512,8 @@ What the function *AddNumbers* is now doing is calling the old value of this fun
 As mentioned ealier, function are variables like any other. The can therefore be a member of a table.  
 Taking again the example of a table that would be a struct for a stripped detector
 ```
-   -- assuming we calibrated our detector and obtained a slope of 'a' and an offset of 'b' for each of the strips
+   -- assuming we calibrated our detector and obtained
+   -- a slope of 'a' and an offset of 'b' for each of the strips
 
    local detector = {
       entry = 9173,
