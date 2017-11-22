@@ -14,4 +14,7 @@ If you simply wish to read how to start an existing script and display histogram
   - [The Environment](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#the-environment)
   - [Tables](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#tables)
   - [Operators and Statements](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#operators-and-statements)
+  - [Reading Tables](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#reading-tables)
+  - [Functions](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#functions)
 - [Functionalities](https://github.com/zupalex/luaXroot/wiki/Overview:-Generalities)
+
