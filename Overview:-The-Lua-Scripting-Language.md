@@ -21,6 +21,10 @@ The following sub-sections are explaining the basic concepts of the Lua scriptin
   - [for loop](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#for-statement)
   - [while loop](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#while-loop)
 - [Reading tables](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#reading-tables)
+- [Functions](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#functions)
+  - [Function Definition](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#function-definition)
+  - [Function Overriding](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#function-overriding)
+  - [Function as table members](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#function-as-table-members)
 
 # Variables and types
 
