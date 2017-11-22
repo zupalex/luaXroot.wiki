@@ -63,7 +63,7 @@ They can behave like a standard C array or as maps with an association of a *key
 More about table [here](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#tables) and [here](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#reading-tables)
 
 ## function
-Self explanatory. Functions are described into more details [here]().
+Self explanatory. Functions are described into more details [here](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#functions).
 
 ## userdata
 *userdata* are used as a link to C pointers. They are particularly useful for example to associate a C++ class to an object that can be manipulated in Lua.  
@@ -441,6 +441,101 @@ Note also that this time we are calling *pairs* and not *ipairs*. The keys are n
 [go back to top](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#introduction)
 
 # Functions
+## Function Definition
+Function definitions in Lua are similar to their C siblings but at the same time very different.  
+For the similarities:
+A function in C
+```
+   int AddNumbers(int a, int b)
+   {
+      return a+b;
+   }
+```
+The same function in Lua
+```
+   local function AddNumbers(a, b)
+      return a+b
+   end
 
+   -- an equivalent function definition would be
+   local AddNumbers = function(a, b)
+      return a+b
+   end
+```
+In the end functions are just like any other more classic variables (numbers, booleans, strings, ...). They can be either **global** or **local**, they can be registered in tables, their assignment can be changed, ... 
+ 
+Functions can be called from within other functions as you would expect:
+```
+   local function AddNumbers(a, b)
+      return a+b
+   end
+
+   local function AddAndSquareResult(a, b)
+      local add = AddNumbers(a, b)
+      return a^2
+   end
+```
+
+## Function Overriding
+Something very handy is the ability to override an existing function. This is particularly useful for several reasons. Let's imagine we have an existing function doing the addition between 2 numbers, included in a module previously loaded. Now we would like this function to add together these numbers only under a specific condition, and would like it to be retroactive on all the scripts using it, even the ones called from outside of our scripts.
+```
+   -- MODULE A previously loaded
+   local function AddNumbers(a, b)
+      return a+b
+   end
+```
+```
+   -- Our own Module
+   local OriginalAddNumbers = AddNumbers    -- we assign to the variable OriginalAddNumbers the current function AddNumbers
+   local function AddNumbers(a, b)
+      if a > b then
+         return OriginalAddNumbers(a, b)
+      else
+         return nil
+      end
+   end
+```
+What the function *AddNumbers* is now doing is calling the old value of this function (merly adding together a and b) only if a is biger than b, and doing nothing otherwise. As long as this override happens after the original *AddNumbers* function is loaded, any call to this function will now call our overridden version, even calls outside of our script(s).
+
+## Function as table members
+As mentioned ealier, function are variables like any other. The can therefore be a member of a table.  
+Taking again the example of a table that would be a struct for a stripped detector
+```
+   -- assuming we calibrated our detector and obtained a slope of 'a' and an offset of 'b' for each of the strips
+
+   local detector = {
+      entry = 9173,
+      energy = 123.456,
+      strip = 3,
+      GetEnCal = function(self)
+         return a[self.strip] * self.energy + b[self.strip]
+      end
+   }
+
+   local en3 = detector.GetEnCal(detector)
+
+   [...]
+
+   detector.strip = 2
+   detector.energy = 987.654
+   local en2 = detector.GetEnCal(detector)
+
+   print(en2)
+   print(en3)
+```
+would print the calibrated energy using first the parameters for the strip 3 then for the strip 2.  
+What happens is that the function *GetEnCal* which is stored in the table *detector* gets called by *detecotr.GetEnCal*. The argument passed is the table *detector* itself, so in the function, self is replaced by *detector*. You can do the rest of the math yourself.  
+You will notice it is not a very elegant syntax. Lua has a nice way of dealing with this. The functions calls could be replaced by
+```
+   local en3 = detector:GetEnCal()
+
+   [...]
+
+   detector.strip = 2
+   detector.energy = 987.654
+   local en2 = detector:GetEnCal()
+```
+The colon (:) instead of the dot (.) when calling a function is actually implicitly passing what is on the left of the ':' as the first argument of the function without having to specify it. It is easy here to follow that the table *detecotr* will then be passed as the first argument in the function *GetEnCal*.  
+This table actually starts to look like a the equivalent of a C++ class with its own methods. There would still be some more job to do to have a class-like behaviors with this table but that's not the subject here (but it is the subject of [this section]()).
 
 [go back to top](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#introduction)
