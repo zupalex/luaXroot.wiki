@@ -6,10 +6,10 @@ Two categories of built-in functions are described in this page.
 
 
 
-[go back to top]()
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
 
 # "Pure" Lua functions
 
 
 
-[go back to top]()
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
