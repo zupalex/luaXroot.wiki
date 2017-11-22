@@ -18,4 +18,11 @@ If you simply wish to read how to start an existing script and display histogram
   - [Functions](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#functions)
   - [Modules and Packages](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#modules-and-packages)
 - [Functionalities](https://github.com/zupalex/luaXroot/wiki/Overview:-Generalities)
+  - [The *TApplication*](https://github.com/zupalex/luaXroot/wiki/Overview:-Functionalitites#the-tapplication-theapp)
+  - [System calls binding](https://github.com/zupalex/luaXroot/wiki/Overview:-Functionalitites#system-calls-binding)
+  - [Inter-process Communications](https://github.com/zupalex/luaXroot/wiki/Overview:-Functionalitites#inter-process-communication-ipc)
+  - [The ROOT Binders](https://github.com/zupalex/luaXroot/wiki/Overview:-Functionalitites#the-root-binders)
+  - [Helper Functions](https://github.com/zupalex/luaXroot/wiki/Overview:-Functionalitites#helper-functions)
+  - [The userlogon.lua](https://github.com/zupalex/luaXroot/wiki/Overview:-Functionalitites#the-userlogonlua)
+  - [Adding Custom Calsses](https://github.com/zupalex/luaXroot/wiki/Overview:-Functionalitites#adding-custom-classes)
 
