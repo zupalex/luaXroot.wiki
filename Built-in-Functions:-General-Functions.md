@@ -1,6 +1,10 @@
 Two categories of built-in functions are described in this page.  
-[Lua binders for C functions](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#lua-binders-for-c-functions).  
-["Pure" Lua functions](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#pure-lua-functions).  
+
+- [Lua binders for C functions](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#lua-binders-for-c-functions).
+  - [System calls and basic functions](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#system-calls-and-basic-functions)
+    - [Lua libraries](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#lua-libraries)
+    - [**luaXroot** additions](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#luaxroot-additions)
+- ["Pure" Lua functions](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#pure-lua-functions).
 
 # Lua binders for C functions
 ## System calls and basic functions
