@@ -1,11 +1,6 @@
 This is the wiki for the **luaXroot** software.
-If you ended up here by accident, I don't know what you could have possibly typed in your search engine.
 
-...  
-...  
-
-If you're still here I guess you either want an index of this documentation or the installation instructions.  
-For the installation, the [README.md is here for that](https://github.com/zupalex/luaXroot#luaxroot).  
+For the installation, see the [README.md](https://github.com/zupalex/luaXroot#luaxroot).  
 The main lines of the documentation can be found below. For a more detailed index [follow this link]().
 
 # [Overview](https://github.com/zupalex/luaXroot/wiki/Overview)
