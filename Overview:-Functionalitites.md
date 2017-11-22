@@ -31,3 +31,12 @@ It includes
 ## Helper functions
 A set of helper function to make the user's life simpler are provided. These functions goes from simple macros to more complex and effective tools.  
 **For example:** Often the user will want to start a task without loosing the ability the interact with the **luaXroot** session and would rather run it in the background instead. For this instance, the helper function *[StartNewTask]()* can be used to create a new thread that will run the requested task in the background while the user can still user the Lua command prompt to perform other operations. This functionality comes with a set of function to communicate with the tasks threads such as *[SendSignal]()* to send for instance a pause request to that running task.
+
+## The userlogon.lua
+When starting **luaXroot** a bunch of scripts are loaded, the main one being luaXrootlogon.lua  
+The core modules are loaded via calls to [*require*](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#modules-and-packages) in this luaXrootlogon.lua script, as well as some general functions.  
+At the very end of the loading process, a call to *require("userlogon.lua")* is made. If such a script is found in the "user" folder of the **luaXroot** repository (it should exist at the first place but be empty save for a few line of comments. If not it is safe to create it) it is then loaded. this "user/userlogon.lua" is where the user will want to put any additional module that he/she would want to load at startup. Bear in mind these modules will be loaded last.
+
+## Adding custom classes
+This is an advanced topic and is [treated in details here]().  
+Tools, helper and wrapper functions are provided to make the process of adding custom classes and interacting with them in Lua as streamlined as possible. A base class ([*LuaUserClass*]()) is provided and any custom class should inherit from it to be able to benefit from these helpful tools.
