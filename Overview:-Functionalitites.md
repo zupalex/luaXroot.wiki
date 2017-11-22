@@ -6,7 +6,7 @@ But in the background, a ROOT *TApplication* is running. It controls all the dis
 ## The TApplication (theApp)
 Only one instance of the *TApplication* can run for one instance of **luaXroot**. It is started on a concurrent thread when **luaXroot** launched.  
 A set of *messages* and *mutexes* are put in place to ensure that the user's action in the Lua command interpreter won't interfere with an action the *TApplication* is currently resolving, effectively putting action requests in a queue until they can be resolved.  
-This *TApplication* instance can be accessed through calls to *theApp* either from the Lua command interpreter or from scripts loaded later. You should though never have to call it except for occasional request to manually *Update* a histogram or a graph. Basically leave that alone if you are not totally sure that you absolutely need to interact with it.
+This *TApplication* instance can be accessed through calls to *theApp* either from the Lua command interpreter or from scripts loaded later. You should though never have to call it except for occasional request to manually *Update* the status of the *TApplication* instance. Basically leave that alone if you are not totally sure that you absolutely need to interact with it.
 
 ## System calls binding
 Though most system calls could be done through an os.execute([insert system call]) here, some of them cannot and it is sometime more convenient to have binder to Lua functions for them.  
