@@ -25,7 +25,7 @@ The following sub-sections are explaining the basic concepts of the Lua scriptin
   - [Function Definition](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#function-definition)
   - [Function Overriding](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#function-overriding)
   - [Function as table members](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#function-as-table-members)
-- [Modules and Packages]()
+- [Modules and Packages](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#modules-and-packages)
 
 # Variables and types
 
