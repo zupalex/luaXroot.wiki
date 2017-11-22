@@ -25,6 +25,7 @@ The following sub-sections are explaining the basic concepts of the Lua scriptin
   - [Function Definition](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#function-definition)
   - [Function Overriding](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#function-overriding)
   - [Function as table members](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#function-as-table-members)
+- [Modules and Packages]()
 
 # Variables and types
 
@@ -541,5 +542,26 @@ You will notice it is not a very elegant syntax. Lua has a nice way of dealing w
 ```
 The colon (:) instead of the dot (.) when calling a function is actually implicitly passing what is on the left of the ':' as the first argument of the function without having to specify it. It is easy here to follow that the table *detecotr* will then be passed as the first argument in the function *GetEnCal*.  
 This table actually starts to look like a the equivalent of a C++ class with its own methods. There would still be some more job to do to have a class-like behaviors with this table but that's not the subject here (but it is the subject of [this section]()).
+
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#introduction)
+
+# Modules and Packages
+
+As said previously, Lua revolves around modules and packages. But what are these?  
+These are merely scripts that are loaded to provide functions or definitions to the main script or other sub-scripts. You can see them as "#include" for a C/C++ script.  
+There are several ways to load modules, the main ones being
+```
+   -- Assuming we have a module in /home/tdrump/science.lua
+
+   -- Option 1: dofile
+   dofile("/home/tdrump/science.lua")
+
+   -- Option 2: require
+   require("science")
+```
+The 2 options are different in what the achieve eventually.  
+The *dofile*  will load the given file no matter where it is as long a a path (absolute or relative) is provided and execute that script, effectively loading whatever is inside. If global variables or functions are declared in the loaded script, then from now on they are available to any other scripts running in the same environment (as long as you try to use them after the script has been loaded).  
+The *require* is a more demanding beast. You notice that you do not specify here anymore the path to the script. This is because require use what you pass as an argument as a hint to find the corresponding script. For it to work you need to have included the path where the script is located in the list of path the *require* function will use to search for it. Also a major difference with *dofile* is that *require* register the script you loaded in the global table *package* and keep track of all the modules you included. This way if several sub-modules calls *require* on the same module, it will effectively be loaded only once. This is not the case with *dofile*. [More info about this topic can be found here](https://www.lua.org/manual/5.3/manual.html#pdf-require).
+
 
 [go back to top](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#introduction)
