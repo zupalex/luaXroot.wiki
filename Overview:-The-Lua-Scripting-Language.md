@@ -243,6 +243,13 @@ When a variable is declared globally like explained earlier, what is happening i
 ```
 The way to process through a table is slightly different according to the way it has been filled (as an array or as an key-value struct like object). These ways are discussed in the next sub-section.
 
+### Concatenating strings from a table
+Tables offer another nice functionality: the concatenation of all the strings contained within a table. For this to work, the table needs to be used a sorted array
+```
+   local str = { "Hello", " ", "World", " !!"}
+   print(table.concat(str))    -- will print "Hello World !!"
+```
+
 [go back to top](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#introduction)
 
 # Operators and Statements
@@ -454,13 +461,6 @@ would print
 ```
 Note that I put a random order for the print out. This is because when the *keys* for a table are not integer of increasing order starting from 1 separated by steps of 1, the order in which they are processed is random.
 Note also that this time we are calling *pairs* and not *ipairs*. The keys are not integers anymore.
-
-### Concatenating strings from a table
-Tables offer another nice functionality: the concatenation of all the strings contained within a table. For this to work, the table needs to be used a sorted array
-```
-   local str = { "Hello", " ", "World", " !!"}
-   print(table.concat(str))    -- will print "Hello World !!"
-```
 
 [go back to top](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language#introduction)
 
