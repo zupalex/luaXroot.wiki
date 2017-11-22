@@ -244,7 +244,7 @@ When a variable is declared globally like explained earlier, what is happening i
 The way to process through a table is slightly different according to the way it has been filled (as an array or as an key-value struct like object). These ways are discussed in the next sub-section.
 
 ### Concatenating strings from a table
-Tables offer another nice functionality: the concatenation of all the strings contained within a table. For this to work, the table needs to be used a sorted array
+Tables offer another nice functionality: the concatenation of all the strings contained within a table. For this to work, the table needs to be used as a sorted array
 ```
    local str = { "Hello", " ", "World", " !!"}
    print(table.concat(str))    -- will print "Hello World !!"
