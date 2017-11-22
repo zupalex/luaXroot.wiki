@@ -485,13 +485,18 @@ Functions can be called from within other functions as you would expect:
 Something very handy is the ability to override an existing function. This is particularly useful for several reasons. Let's imagine we have an existing function doing the addition between 2 numbers, included in a module previously loaded. Now we would like this function to add together these numbers only under a specific condition, and would like it to be retroactive on all the scripts using it, even the ones called from outside of our scripts.
 ```
    -- MODULE A previously loaded
+
    local function AddNumbers(a, b)
       return a+b
    end
+
 ```
 ```
    -- Our own Module
-   local OriginalAddNumbers = AddNumbers    -- we assign to the variable OriginalAddNumbers the current function AddNumbers
+
+   local OriginalAddNumbers = AddNumbers
+   -- we assigned to the variable OriginalAddNumbers the current function AddNumbers
+
    local function AddNumbers(a, b)
       if a > b then
          return OriginalAddNumbers(a, b)
@@ -499,6 +504,7 @@ Something very handy is the ability to override an existing function. This is pa
          return nil
       end
    end
+
 ```
 What the function *AddNumbers* is now doing is calling the old value of this function (merly adding together a and b) only if a is biger than b, and doing nothing otherwise. As long as this override happens after the original *AddNumbers* function is loaded, any call to this function will now call our overridden version, even calls outside of our script(s).
 
