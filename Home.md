@@ -7,7 +7,7 @@ The main lines of the documentation can be found below. For a more detailed inde
 - [The Lua scripting language](https://github.com/zupalex/luaXroot/wiki/Overview:-The-Lua-Scripting-Language)
 - [Functionalities](https://github.com/zupalex/luaXroot/wiki/Overview:-Functionalitites)
 
-# Built-in functions
+# [Built-in functions](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions)
 - [General functions](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
 - [ROOT libraries binding](https://github.com/zupalex/luaXroot/wiki/ROOT-libraries-Lua-binding)
 
