@@ -1,0 +1,1 @@
+This section explain in details the different built-in functions and their usage.
