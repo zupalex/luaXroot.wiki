@@ -16,7 +16,7 @@
     <li><a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysexec)">SysExec</a></li>
     <li><a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysfork)">SysFork</a></li>
     </ul></details>
-- [Inter-Process Commubications](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#inter-process-communications)
+- [Inter-Process Communications](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#inter-process-communications)
   - <details><summary><a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#messages-queues">Message Queues</a></summary>
     <ul>
     <li><a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#msgget">MsgGet</a></li>
@@ -206,6 +206,11 @@ Example
 **luaXroot** offer binders for the different inter-process communication tools
 
 ## Messages Queues
+**luaXroot** proveds "raw" bindings for the Messages Queues functions as well as wrapper and helper functions.  
+The "raw" binders are presented first: [*MsgGet*](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#msgget), [*MsgSnd*](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#msgsnd), [*MsgRcv*](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#msgsnd), [*MsgCtl*](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#msgctl)
+
+#### "Raw" binders
+
 ### *MsgGet*
 ({**key**=\<int\>, *[o]* **flags**=\<string\, "IPC_CREAT | IPC_EXCL | 0666">})  
 *Return values*: **int**
@@ -245,7 +250,7 @@ For an explanation about *mtype* and *flags* (optionnal arguments) see [this lin
 ({**msgid**=\<int\>, **format**=\<table\>, *[o]* **mtype**=\<int\, 0>, *[o]* **flags**=\<string\>})  
 *Return values*: **table**, **bool**
 
-Receive the message in the message queue identified by *msgid*. It uses the *format* table to determine how to read the message, similarly to the [*MsgSnd*]() function.
+Receive the message in the message queue identified by *msgid*. It uses the *format* table to determine how to read the message, similarly to the [*MsgSnd*](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#msgsnd) function.
 
 For an explanation about *mtype* and *flags* (optionnal arguments) see [this link](http://man7.org/linux/man-pages/man2/msgop.2.html).
 
@@ -263,6 +268,43 @@ The supported operations are:
 These operations are described [here](http://man7.org/linux/man-pages/man2/msgctl.2.html).
 
 [go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
+
+#### Helpers and Wrappers
+Most of these functions are registered in the table *mgsq*
+
+### *PrintMessagesQueueHelp*
+()
+*Return values*: **nil**
+
+Display help on creating or getting a message queue.
+
+### *msgq.ListActiveMsgqs*
+()
+*Return values*: **nil**
+
+Print a list of the active messages queues and provide statistics.
+
+### *MsgqObject*
+A Lua Class used to manipulate more easily messages queues.
+
+##### Members
+- *path*: path to the message queue file (if any).
+- *fd*: file descriptor of the message queue file (if any).
+- *key*: key used to open the message queue.
+- *id*: identifier of the message queue.
+- *size*: size in bytes of the messages sent and received.
+- *owner*: whether or not the MsgqObject is the owner of the message queue
+
+##### Methods
+- *Receive*(\<table\>, \<int\>, \<string\>)
+    Receive a message using:
+      - argument 1 as the [*format* table](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#msgsnd)
+      - argument 2 as *mtype*
+      - argument 3 as *flags*
+
+### *msgq.CreateMsgq*
+()
+*Return values*: **MsgqObject**
 
 ## Semaphores
 
