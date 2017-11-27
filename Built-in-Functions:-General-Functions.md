@@ -1,6 +1,6 @@
 - [System calls and basic functions](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#system-calls-and-basic-functions)
   - [Lua libraries](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#lua-libraries)
-  - <details><summary> [**luaXroot** additions](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#luaxroot-additions) </summary><p>
+  - <details><summary><p> [**luaXroot** additions](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#luaxroot-additions) </p></summary><p>
 
     - [SysOpen](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysopen)
     - [SysClose](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysclose)
