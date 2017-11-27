@@ -9,7 +9,7 @@ Two categories of built-in functions are described in this page.
 # Lua binders for C functions
 ## System calls and basic functions
 ### Lua libraries
-Lua includes an interface to call some system functions. The [os library](https://www.lua.org/manual/5.3/manual.html#6.9).  
+Lua includes an interface to call some system functions. The [*os* library](https://www.lua.org/manual/5.3/manual.html#6.9).  
 A useful function is for instance the *getenv* function allowing you to retrieve environment variables from a Lua script
 ```
    os.getenv("ROOTSYS")    -- will return the path the the ROOT installation
