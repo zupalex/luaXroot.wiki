@@ -3,6 +3,19 @@ Two categories of built-in functions are described in this page.
 - [System calls and basic functions](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#system-calls-and-basic-functions)
   - [Lua libraries](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#lua-libraries)
   - [**luaXroot** additions](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#luaxroot-additions)
+    - [SysOpen](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysopen)
+    - [SysClose](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysclose)
+    - [SysFtruncate](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysftruncate)
+    - [SysRead](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysread)
+    - [SysWrite](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#syswrite)
+    - [SysDup](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysdup)
+    - [SysDup2](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysdup2)
+    - [MakePipe](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#makepipe)
+    - [MakeFifo](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#makefifo)
+    - [SysFtok](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysftok)
+    - [SysSelect](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysselect)
+    - [SysExec](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysexec)
+    - [SysFork](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysfork)
 
 # System calls and basic functions
 ## Lua libraries
