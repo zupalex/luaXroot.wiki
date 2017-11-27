@@ -1,10 +1,10 @@
 - [System calls and basic functions](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#system-calls-and-basic-functions)
   - [Lua libraries](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#lua-libraries)
   - <details><summary><a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#luaxroot-additions"><b>luaXroot</b></a></summary>
-    - <a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysopen)">SysOpen</a>
-    - <a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysclose)">SysClose</a>
-    - <a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysftruncate)">SysFtruncate</a>
-    - <a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysread)">SysRead</a>
+    <p>- <a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysopen)">SysOpen</a></p>
+    <p>- <a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysclose)">SysClose</a></p>
+    <p>- <a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysftruncate)">SysFtruncate</a></p>
+    <p>- <a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysread)">SysRead</a></p>
     - <a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#syswrite)">SysWrite</a>
     - <a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysdup)">SysDup</a>
     - <a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysdup2)">SysDup2</a>
