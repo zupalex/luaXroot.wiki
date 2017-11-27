@@ -2,18 +2,18 @@
   - [Lua libraries](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#lua-libraries)
   - <details><summary><a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#luaxroot-additions"><b>luaXroot</b></a></summary>
     - <a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysopen)">SysOpen</a>
-    - [SysClose](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysclose)
-    - [SysFtruncate](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysftruncate)
-    - [SysRead](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysread)
-    - [SysWrite](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#syswrite)
-    - [SysDup](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysdup)
-    - [SysDup2](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysdup2)
-    - [MakePipe](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#makepipe)
-    - [MakeFifo](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#makefifo)
-    - [SysFtok](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysftok)
-    - [SysSelect](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysselect)
-    - [SysExec](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysexec)
-    - [SysFork](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysfork)
+    - <a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysclose)">SysClose</a>
+    - <a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysftruncate)">SysFtruncate</a>
+    - <a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysread)">SysRead</a>
+    - <a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#syswrite)">SysWrite</a>
+    - <a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysdup)">SysDup</a>
+    - <a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysdup2)">SysDup2</a>
+    - <a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#makepipe)">MakePipe</a>
+    - <a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#makefifo)">MakeFifo</a>
+    - <a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysftok)">SysFtok</a>
+    - <a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysselect)">SysSelect</a>
+    - <a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysexec)">SysExec</a>
+    - <a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysfork)">SysFork</a>
     </details>
 - [Inter-Process Commubications](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#inter-process-communications)
   - [Message Queues](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#messages-queues)
