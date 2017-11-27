@@ -32,7 +32,7 @@ examples: \<integer\>, \<float, 3.14157\>, \<string, "O_RDONLY | O_NONBLOCK"\>, 
 
 ### *SysOpen*
 ({**name=**\<string\>, *[o]* **flags**=\<string, "O_RDONLY | O_NONBLOCK"\>, *[o]* **mode**=\<string, "0666"\>})  
-Return values: **int**
+*Return values*: **int**
 
 Returns an integer corresponding to the [file descriptor](https://en.wikipedia.org/wiki/File_descriptor) associated to the opened file.  
 Takes an arguments table.  
@@ -42,13 +42,14 @@ You might want to use this function instead of the *io.open* if you want more co
 *mode*: permission on the file given as a string (default "0666")  
 
 ### *SysClose* 
-(\<int\>)
+(\<int\>)  
+*Return values*: **nil**
 
 Closes the file associated to the file descriptor passed as the first argument.
 
 ### *SysFtruncate*
-({**fd**=\<int\>, **size**=\<int\>})
-Return values: **nil**
+({**fd**=\<int\>, **size**=\<int\>})  
+*Return values*: **nil**
 
 Causes the file associated to the file descriptor *fd* to be truncated to exactly the size specified by *size*.  
 It If the file previously was larger than this size, the extra data is lost. If the file previously was shorter, it is extended, and the extended part reads as null bytes ('\0').  
@@ -56,55 +57,55 @@ The file offset is not changed.
 [more information](https://linux.die.net/man/2/ftruncate)
 
 ### *SysRead*
-({**fd**=\<int\>, *[o]* **size**=\<int\>})
-Return values: **string**, **int**
+({**fd**=\<int\>, *[o]* **size**=\<int\>})  
+*Return values*: **string**, **int**
 
 Read *size* bytes from the file corresponding to the file descriptor *fd*. If *size* is not specified, read all the available data.  
 It returns the read data as a string, followed by the amount of bytes read.
 
 ### *SysWrite* 
-({**fd**=\<int\>, **data**=\<string\>, *[o]* **size**=\<int\>})
-Return values: **int**
+({**fd**=\<int\>, **data**=\<string\>, *[o]* **size**=\<int\>})  
+*Return values*: **int**
 
 Write *size* bytes from the string *data* to the file associated to the file descriptor *fd*. If *size* is not specified, it writes all the available data.  
 It returns the amount of bytes written.
 
 ### *SysDup* 
-(\int\>)
-Return values: **int**
+(\int\>)  
+*Return values*: **int**
 
 Creates a copy of the file descriptor given as the first argument using the lowest-numbered unused file descriptor.  
 It returns that new file descriptor.
 
 ### *SysDup2*
-(\<int\>, \<int\>)
-Return values: **nil**
+(\<int\>, \<int\>)  
+*Return values*: **nil**
 
 Performs the same operation as [SysDup]() but using the file descriptor provided as second argument instead of the lowest-numbered unused one.
 
 ### *MakePipe*
-()
-Return values: **int**, **int**
+()  
+*Return values*: **int**, **int**
 
 Creates a pipe between 2 file descriptors and returns them (the first one is the input of the pipe, the second one is the ouput).
 
 ### *MakeFifo*
-({**name**=\<string\>, *[o]* **mode**=\<string, "0777"\>})
-Return values: **nil**
+({**name**=\<string\>, *[o]* **mode**=\<string, "0777"\>})  
+*Return values*: **nil**
 
 Create a FiFo using the *name* argument.  
 *mode* is the permission
 
 ### *SysFtok*
-({**pathname**=\<string\>, *[o]* **id**=\<int, 90\>})
-Return values: **int**
+({**pathname**=\<string\>, *[o]* **id**=\<int, 90\>})  
+*Return values*: **int**
 
 Generates a key using the *pathname* argument. This key is used to initiate [Semaphores](), [Messages Queues]() or [Shared Memory Segments]().  
 *id* is used only if more than 1 key need to be generated using the same file
 
 ### *SysSelect*
-({*[o]* **read**=\<table\>, *[o]* **write**=\<table\>, *[o]* **exception**=\<table\>})
-Return values: **table**, **table**, **table**
+({*[o]* **read**=\<table\>, *[o]* **write**=\<table\>, *[o]* **exception**=\<table\>})  
+*Return values*: **table**, **table**, **table**
 
 Allows to monitor multiple file descriptors simultaneously, and check whether any of these is *ready* for one of the following operations: read, write and exceptions.  
 The file descriptors you wish to monitor should be placed in tables and passed in the matching category.  
@@ -112,8 +113,8 @@ When *SysSelect* returns, it returns 3 tables/nil values. The first value is eit
 For a detailed description of the *select* C function, [click here](http://man7.org/linux/man-pages/man2/select.2.html).
 
 ### *SysExec*
-({**file**=\<string\>, **args**=\<table\>, *[o]* **env**=\<table\>})
-Return values: **nil**
+({**file**=\<string\>, **args**=\<table\>, *[o]* **env**=\<table\>})  
+*Return values*: **nil**
 
 Execute the process corresponding to the command *file* with the arguments *args*. The first argument in the *args* table must be the command to execute. It is often redundant with the *file*.  
 A list of environment variables can be passed in *env*.  
@@ -123,8 +124,8 @@ For instance, one could run the *echo* command inside a Lua script
 ```
 
 ### *SysFork*
-({**fn**=\<function\>, *[o]* **args**=\<table\>, *[o]* **preinit**=\<function\>})
-Return values: **nil**
+({**fn**=\<function\>, *[o]* **args**=\<table\>, *[o]* **preinit**=\<function\>})  
+*Return values*: **nil**
 
 [Fork](http://man7.org/linux/man-pages/man2/fork.2.html) the process and execute the function *fn* with the arguments *args* in the child process.  
 This can be used to start a new task in the background. Note that this function duplicates the process and does not create a new thread. It's usage is very specific and does not allow further communication with the forked process from the master process. [*StartNewTask*]() should be the preferred method when one wants to start a new background task.  
