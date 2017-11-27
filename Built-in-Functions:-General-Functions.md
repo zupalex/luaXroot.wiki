@@ -179,8 +179,9 @@ Execute the process corresponding to the command *file* with the arguments *args
 A list of environment variables can be passed in *env*.  
 For instance, one could run the *echo* command inside a Lua script
 ```lua
-   SysExec({file="echo", args={"echo", "Hellow World"}}) -- will display on screen "Hello World" 
-                                                         -- and terminate the process
+   SysExec({file="echo", args={"echo", "Hellow World"}}) 
+   -- this will display on screen "Hello World" 
+   -- and terminate the process
 ```
 [go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
 
