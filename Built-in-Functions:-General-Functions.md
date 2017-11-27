@@ -15,8 +15,7 @@
     <li><a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysselect)">SysSelect</a></li>
     <li><a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysexec)">SysExec</a></li>
     <li><a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysfork)">SysFork</a></li>
-    </ul>
-    </details>
+    </ul></details>
 - [Inter-Process Commubications](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#inter-process-communications)
   - <details><summary><a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#messages-queues">Message Queues</a></summary>
     <ul>
@@ -24,12 +23,23 @@
     <li><a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#msgsnd">MsgSnd</a></li>
     <li><a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#msgrcv">MsgRcv</a></li>
     <li><a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#msgclt">MsgCtl</a></li>
-    </ul>
-    </details>
-  - [Semaphores](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#semaphores)
-  - [Shared Memory Segments](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#shared-memory-segments)
-  - [Memory Mapped Files](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#memory-mapped-files)
-  - [Sockets](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sockets)
+    </ul></details>
+  - <details><summary><a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#semaphores">Semaphores</a></summary>
+    <ul>
+    <li><a href=""></a></li>
+    </ul></details>
+  - <details><summary><a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#shared-memory-segments)">Shared Memory Segments</a></summary>
+    <ul>
+    <li><a href=""></a></li>
+    </ul></details>
+  - <details><summary><a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#memory-mapped-files">Memory Mapped Files</a></summary>
+    <ul>
+    <li><a href=""></a></li>
+    </ul></details>
+  - <details><summary><a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sockets">Sockets</a></summary>
+    <ul>
+    <li><a href=""></a></li>
+    </ul></details>
 
 # System calls and basic functions
 ## Lua libraries
