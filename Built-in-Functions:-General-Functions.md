@@ -209,7 +209,7 @@ Example
 **luaXroot** proveds "raw" bindings for the Messages Queues functions as well as wrapper and helper functions.  
 The "raw" binders are presented first: [*MsgGet*](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#msgget), [*MsgSnd*](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#msgsnd), [*MsgRcv*](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#msgsnd), [*MsgCtl*](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#msgctl)
 
-<p style="font-size:600%;">"Raw" binders</p>
+"Raw" binders
 
 ### *MsgGet*
 ({**key**=\<int\>, *[o]* **flags**=\<string\, "IPC_CREAT | IPC_EXCL | 0666">})  
@@ -229,8 +229,8 @@ The *data* argument is a table containing itself 2 subtables:
 *format* is the string identifier of the elements inside the message.  
 *values* are the values of the elements inside the message.  
 Example
-```
-   [... Some code before generating a key msgkey ... ]
+```lua
+   -- [... Some code before generating a key msgkey ... ]
 
    mid = MsgGet({key=msgkey})
 
