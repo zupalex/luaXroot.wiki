@@ -67,7 +67,7 @@ examples: \<integer\>, \<float, 3.14157\>, \<string, "O_RDONLY | O_NONBLOCK"\>, 
 - A *[o]* in front of an argument means that it's optional.
 - Some functions takes an arguments table. In this case the arguments are enclosed with *{ ... }*. Each argument inside the table has a name that **MUST** be specified when calling the function. The advantage of arguments tables is that optional arguments can be omitted completely when calling the function, and passed in any order.
 
-### *SysOpen*
+#### *SysOpen*
 ({**name=**\<string\>, *[o]* **flags**=\<string, "O_RDONLY | O_NONBLOCK"\>, *[o]* **mode**=\<string, "0666"\>})  
 *Return values*: **int**
 
