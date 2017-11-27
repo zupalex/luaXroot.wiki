@@ -96,12 +96,15 @@ Creates a pipe between 2 file descriptors and returns them (the first one is the
 Create a FiFo using the *name* argument.  
 *mode* is the permission
 
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
 ### *SysFtok*
 ({**pathname**=\<string\>, *[o]* **id**=\<int, 90\>})  
 *Return values*: **int**
 
 Generates a key using the *pathname* argument. This key is used to initiate [Semaphores](), [Messages Queues]() or [Shared Memory Segments]().  
 *id* is used only if more than 1 key need to be generated using the same file
+
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
 
 ### *SysSelect*
 ({*[o]* **read**=\<table\>, *[o]* **write**=\<table\>, *[o]* **exception**=\<table\>})  
@@ -111,6 +114,8 @@ Allows to monitor multiple file descriptors simultaneously, and check whether an
 The file descriptors you wish to monitor should be placed in tables and passed in the matching category.  
 When *SysSelect* returns, it returns 3 tables/nil values. The first value is either **_nil_** (if no file descriptor was ready to be read or if none were being monitored for read operation) or a table containing all the file descriptors ready to be read. The second value return is the same for the write operation and the third is for the exception operation.  
 For a detailed description of the *select* C function, [click here](http://man7.org/linux/man-pages/man2/select.2.html).
+
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
 
 ### *SysExec*
 ({**file**=\<string\>, **args**=\<table\>, *[o]* **env**=\<table\>})  
@@ -122,6 +127,7 @@ For instance, one could run the *echo* command inside a Lua script
 ```
    SysExec({file="echo", args={"echo", "Hellow World"}}) -- will display on screen "Hello World" and terminate the process
 ```
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
 
 ### *SysFork*
 ({**fn**=\<function\>, *[o]* **args**=\<table\>, *[o]* **preinit**=\<function\>})  
