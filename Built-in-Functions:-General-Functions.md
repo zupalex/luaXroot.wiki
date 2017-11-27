@@ -178,3 +178,80 @@ Example
 
 [go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
 
+# Inter-Process Communications
+**luaXroot** offer binders for the different inter-process communication tools
+
+## Messages Queues
+### *MsgGet*
+({**key**=\<int\>, *[o]* **flags**=\<string\, "IPC_CREAT | IPC_EXCL | 0666">})  
+*Return values*: **int**
+
+Create or retrieve a message queue using the key provided by the argument *key* and returns its ID. The fact that the message queue is created or not depends on the *flags* specified. See this link for a [list of the possible flags](http://pubs.opengroup.org/onlinepubs/7908799/xsh/sysipc.h.html).
+
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
+
+### *MsgSnd*
+({**msgid**=\<int\>, **data**=\<table\>, *[o]* **mtype**=\<int\, 0>, *[o]* **flags**=\<string\>})  
+*Return values*: **nil**
+
+Send the message contained in the table *data* to the message queue identified by *msgid*.
+The *data* argument is a table containing itself 2 subtables:  
+*data*={**format**=\<table\>, **values**=\<table\>}  
+*format* is the string identifier of the elements inside the message.  
+*values* are the values of the elements inside the message.  
+Example
+```
+   [... Some code before generating a key msgkey ... ]
+
+   mid = MsgGet({key=msgkey})
+
+   local message_vals = { 3.14157, "Hello World", true, -8 }
+   local message_format = { "float", "string", "bool", "int" }
+
+   local message = { format=message_format , values=message_vals }
+
+   MsgSnd( { msgid=mid, data=message } )
+```
+
+For an explanation about *mtype* and *flags* (optionnal arguments) see [this link](http://man7.org/linux/man-pages/man2/msgop.2.html).
+
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
+
+### *MsgRcv*
+({**msgid**=\<int\>, **format**=\<table\>, *[o]* **mtype**=\<int\, 0>, *[o]* **flags**=\<string\>})  
+*Return values*: **table**, **bool**
+
+Receive the message in the message queue identified by *msgid*. It uses the *format* table to determine how to read the message, similarly to the [*MsgSnd*]() function.
+
+For an explanation about *mtype* and *flags* (optionnal arguments) see [this link](http://man7.org/linux/man-pages/man2/msgop.2.html).
+
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
+
+### *MsgCtl*
+({**msgid**=\<int\>, **cmd**=\<int\>})  
+*Return values*: **nil** OR **table** (depending on *cmd* argument)
+
+Perform the operation identified by *cmd* on the message queue identified by *msgid*.  
+The supported operations are:
+- IPC_STAT: get statistics about the message queue
+- IPC_RMID: mark the message queue for deletion
+
+These operations are described [here](http://man7.org/linux/man-pages/man2/msgctl.2.html).
+
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
+
+## Semaphores
+
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
+
+## Shared Memory Segments
+
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
+
+## Memory Mapped Files
+
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
+
+## Sockets
+
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
