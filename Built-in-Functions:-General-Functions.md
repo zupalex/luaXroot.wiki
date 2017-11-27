@@ -67,7 +67,7 @@ examples: \<integer\>, \<float, 3.14157\>, \<string, "O_RDONLY | O_NONBLOCK"\>, 
 - A *[o]* in front of an argument means that it's optional.
 - Some functions takes an arguments table. In this case the arguments are enclosed with *{ ... }*. Each argument inside the table has a name that **MUST** be specified when calling the function. The advantage of arguments tables is that optional arguments can be omitted completely when calling the function, and passed in any order.
 
-#### *SysOpen*
+### *SysOpen*
 ({**name=**\<string\>, *[o]* **flags**=\<string, "O_RDONLY | O_NONBLOCK"\>, *[o]* **mode**=\<string, "0666"\>})  
 *Return values*: **int**
 
@@ -209,7 +209,7 @@ Example
 **luaXroot** proveds "raw" bindings for the Messages Queues functions as well as wrapper and helper functions.  
 The "raw" binders are presented first: [*MsgGet*](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#msgget), [*MsgSnd*](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#msgsnd), [*MsgRcv*](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#msgsnd), [*MsgCtl*](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#msgctl)
 
-#### "Raw" binders
+<p style="font-size:150%;color:#7124B1">"Raw" binders</p>
 
 ### *MsgGet*
 ({**key**=\<int\>, *[o]* **flags**=\<string\, "IPC_CREAT | IPC_EXCL | 0666">})  
@@ -269,7 +269,7 @@ These operations are described [here](http://man7.org/linux/man-pages/man2/msgct
 
 [go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
 
-#### Helpers and Wrappers
+## Helpers and Wrappers
 Most of these functions are registered in the table *mgsq*
 
 ### *PrintMessagesQueueHelp*
