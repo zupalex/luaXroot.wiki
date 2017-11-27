@@ -2,9 +2,7 @@ Two categories of built-in functions are described in this page.
 
 - [System calls and basic functions](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#system-calls-and-basic-functions)
   - [Lua libraries](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#lua-libraries)
-  - [**luaXroot** additions](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#luaxroot-additions)
-    <details>
-    <summary> Functions List </summary><p>
+  - [**luaXroot** additions](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#luaxroot-additions) <details><summary> Functions List </summary><p>
 
     - [SysOpen](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysopen)
     - [SysClose](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysclose)
