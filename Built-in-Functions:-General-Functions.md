@@ -71,7 +71,7 @@ Write *size* bytes from the string *data* to the file associated to the file des
 It returns the amount of bytes written.
 
 ### *SysDup* 
-(\int\>)  
+(\<int\>)  
 *Return values*: **int**
 
 Creates a copy of the file descriptor given as the first argument using the lowest-numbered unused file descriptor.  
