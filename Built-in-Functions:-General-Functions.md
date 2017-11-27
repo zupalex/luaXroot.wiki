@@ -16,6 +16,12 @@
     - [SysExec](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysexec)
     - [SysFork](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysfork)
     </p></details>
+- [Inter-Process Commubications](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#inter-process-communications)
+  - [Message Queues](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#messages-queues)
+  - [Semaphores](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#semaphores)
+  - [Shared Memory Segments](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#shared-memory-segments)
+  - [Memory Mapped Files](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#memory-mapped-files)
+  - [Sockets](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sockets)
 
 # System calls and basic functions
 ## Lua libraries
