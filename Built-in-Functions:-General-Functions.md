@@ -45,8 +45,8 @@
 ## Lua libraries
 Lua includes an interface to call some system functions. The [*os* library](https://www.lua.org/manual/5.3/manual.html#6.9).  
 A useful function is for instance the *getenv* function allowing you to retrieve environment variables from a Lua script
-```
-   os.getenv("ROOTSYS")    -- will return the path the the ROOT installation
+```lua
+   os.getenv("ROOTSYS") -- will return the path the the ROOT installation
 ```
 Lua also includes:
 - a [*math*](https://www.lua.org/manual/5.3/manual.html#6.7) library with common and useful mathematical functions.
@@ -178,8 +178,9 @@ For a detailed description of the *select* C function, [click here](http://man7.
 Execute the process corresponding to the command *file* with the arguments *args*. The first argument in the *args* table must be the command to execute. It is often redundant with the *file*.  
 A list of environment variables can be passed in *env*.  
 For instance, one could run the *echo* command inside a Lua script
-```
-   SysExec({file="echo", args={"echo", "Hellow World"}}) -- will display on screen "Hello World" and terminate the process
+```lua
+   SysExec({file="echo", args={"echo", "Hellow World"}}) -- will display on screen "Hello World" 
+                                                         -- and terminate the process
 ```
 [go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
 
@@ -190,14 +191,15 @@ For instance, one could run the *echo* command inside a Lua script
 [Fork](http://man7.org/linux/man-pages/man2/fork.2.html) the process and execute the function *fn* with the arguments *args* in the child process.  
 This can be used to start a new task in the background. Note that this function duplicates the process and does not create a new thread. It's usage is very specific and does not allow further communication with the forked process from the master process. [*StartNewTask*]() should be the preferred method when one wants to start a new background task.  
 Example
-```
+```lua
    local EchoFn = function(message)
       SysExec({file="echo", args={"echo", message}})
    end
 
-   SysFork({fn=EchoFn, args={"Hello World"}}) -- Will create a clone of the current process. 
-                                              -- The cloned process will execute the command *echo "Hello World"* 
-                                              -- and terminate while the master process whill keep on running.
+   SysFork({fn=EchoFn, args={"Hello World"}})
+   -- This command created a clone of the current process. 
+   -- The cloned process will execute the command *echo "Hello World"* 
+   -- and terminate while the master process whill keep on running.
 ```
 
 [go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
