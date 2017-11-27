@@ -1,7 +1,7 @@
 - [System calls and basic functions](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#system-calls-and-basic-functions)
   - [Lua libraries](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#lua-libraries)
-  - <details><summary><a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#luaxroot-additions"><b>luaXroot</b></a></summary><p>
-    - [SysOpen](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysopen)
+  - <details><summary><a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#luaxroot-additions"><b>luaXroot</b></a></summary>
+    - <a href="https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysopen)">SysOpen</a>
     - [SysClose](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysclose)
     - [SysFtruncate](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysftruncate)
     - [SysRead](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysread)
@@ -14,7 +14,7 @@
     - [SysSelect](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysselect)
     - [SysExec](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysexec)
     - [SysFork](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#sysfork)
-    </p></details>
+    </details>
 - [Inter-Process Commubications](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#inter-process-communications)
   - [Message Queues](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#messages-queues)
   - [Semaphores](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#semaphores)
