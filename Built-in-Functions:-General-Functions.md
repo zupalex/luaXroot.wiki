@@ -30,7 +30,9 @@ examples: <integer>, <float, 3.14157>, <string, "O_RDONLY | O_NONBLOCK">, ...
 - A *[o]* in front of an argument means that it's optional.
 - Some functions takes an arguments table. In this case the arguments are enclosed with *{ ... }*. Each argument inside the table has a name that **MUST** be specified when calling the function.
 
-### int *SysOpen* ({name=<string>, [o] flags=<string, "O_RDONLY | O_NONBLOCK">, [o] mode=<string, "0666">})
+### int **_SysOpen_**
+({name=<string>, [o] flags=<string, "O_RDONLY | O_NONBLOCK">, [o] mode=<string, "0666">})  
+
 Returns an integer corresponding to the [file descriptor](https://en.wikipedia.org/wiki/File_descriptor) associated to the opened file.  
 Takes an arguments table.  
 You might want to use this function instead of the *io.open* if you want more controls over how the file is opened (permissions, ...)
