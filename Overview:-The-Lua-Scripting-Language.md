@@ -31,7 +31,7 @@ The following sub-sections are explaining the basic concepts of the Lua scriptin
 
 Unlike a language like C, Lua variables do not *need* to be declared nor typed. For instance in C you would need to write the following to assign 3 variables to respectively integer, string of character and floating point number
 
-```
+```C++
 int i = 5;
 string s = "This is a string";
 float f = 3.14157;
@@ -39,7 +39,7 @@ float f = 3.14157;
 
 In Lua you would write directly
 
-```
+```lua
 i = 5
 s = "This is a string"
 f = 3.14157
@@ -47,7 +47,7 @@ f = 3.14157
 
 The types are deduced from the assigned value. They are also not definitive. You could reassigned the variable i later on to something else with a different type. Note that you also do not need anything at the end of a line to terminate it. You can though use a semi-colon to separate different statements on the same line
 
-```
+```lua
 i = 5; s = "This is a string"; f = 3.14157
 ```
 
@@ -62,12 +62,12 @@ They are the same than their C counterpart types.
 *number* are either integer or floating point, without distinction.    
 *string* are chain of characters of variable length terminated by '**\0**' or the **NULL** character.  
 *string* can be concatenated together using the operator ".."
-```
+```lua
    print("Hello".." World".." !!")
 ```
 would print on screen "Hello World !!".
 Please note that if you need to sequentially concatenate strings this might not be very efficient. For instance it is not recommended to do the following
-```
+```lua
    local s = "Hello"
    s = s.." World"
    s = s.." !!"
@@ -95,8 +95,8 @@ We don't really care here.
 
 Variables are scoped in Lua as they are in other languages. For instance a C snippet that would be
 
-```
-[assuming a boolean x has been set earlier in the code]
+```c
+ -- [assuming a boolean x has been set earlier in the code]
 
 int a;                                      // a is declared here
 
