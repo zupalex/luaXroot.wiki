@@ -41,11 +41,15 @@ You might want to use this function instead of the *io.open* if you want more co
 *flags*: define how the file will be opened ("O_RDONLY" for read only, "O_RDWR" for read and write, ...). They have to be given as a string. Bitwise AND and OR operations are possible (e.g. "O_RDONLY | O_NONBLOCK"). See [this page](https://linux.die.net/man/3/open) for the different flags.  
 *mode*: permission on the file given as a string (default "0666")  
 
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
+
 ### *SysClose* 
 (\<int\>)  
 *Return values*: **nil**
 
 Closes the file associated to the file descriptor passed as the first argument.
+
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
 
 ### *SysFtruncate*
 ({**fd**=\<int\>, **size**=\<int\>})  
@@ -56,12 +60,16 @@ It If the file previously was larger than this size, the extra data is lost. If 
 The file offset is not changed.  
 [more information](https://linux.die.net/man/2/ftruncate)
 
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
+
 ### *SysRead*
 ({**fd**=\<int\>, *[o]* **size**=\<int\>})  
 *Return values*: **string**, **int**
 
 Read *size* bytes from the file corresponding to the file descriptor *fd*. If *size* is not specified, read all the available data.  
 It returns the read data as a string, followed by the amount of bytes read.
+
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
 
 ### *SysWrite* 
 ({**fd**=\<int\>, **data**=\<string\>, *[o]* **size**=\<int\>})  
@@ -70,6 +78,8 @@ It returns the read data as a string, followed by the amount of bytes read.
 Write *size* bytes from the string *data* to the file associated to the file descriptor *fd*. If *size* is not specified, it writes all the available data.  
 It returns the amount of bytes written.
 
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
+
 ### *SysDup* 
 (\<int\>)  
 *Return values*: **int**
@@ -77,17 +87,23 @@ It returns the amount of bytes written.
 Creates a copy of the file descriptor given as the first argument using the lowest-numbered unused file descriptor.  
 It returns that new file descriptor.
 
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
+
 ### *SysDup2*
 (\<int\>, \<int\>)  
 *Return values*: **nil**
 
 Performs the same operation as [SysDup]() but using the file descriptor provided as second argument instead of the lowest-numbered unused one.
 
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
+
 ### *MakePipe*
 ()  
 *Return values*: **int**, **int**
 
 Creates a pipe between 2 file descriptors and returns them (the first one is the input of the pipe, the second one is the ouput).
+
+[go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
 
 ### *MakeFifo*
 ({**name**=\<string\>, *[o]* **mode**=\<string, "0777"\>})  
@@ -97,6 +113,7 @@ Create a FiFo using the *name* argument.
 *mode* is the permission
 
 [go back to top](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions)
+
 ### *SysFtok*
 ({**pathname**=\<string\>, *[o]* **id**=\<int, 90\>})  
 *Return values*: **int**
