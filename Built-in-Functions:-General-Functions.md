@@ -297,11 +297,10 @@ A Lua Class used to manipulate more easily messages queues.
 - *owner*: whether or not the MsgqObject is the owner of the message queue
 
 ##### Methods
-- *Receive*(\<table\>, \<int\>, \<string\>)  
-    Receive a message using:
-      - argument 1 as the [*format* table](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#msgsnd)
-      - argument 2 as *mtype*
-      - argument 3 as *flags*
+- *Receive*(\<table\>, \<int\>, \<string\>) : Receive a message
+  - argument 1 as the [*format* table](https://github.com/zupalex/luaXroot/wiki/Built-in-Functions:-General-Functions#msgsnd)
+  - argument 2 as *mtype*
+  - argument 3 as *flags*
 
 ### *msgq.CreateMsgq*
 ()
